@@ -1,6 +1,6 @@
 <p>Welcome to the qckcmd <strike>wiki</strike> scratchpad!</p>
-<p>I am using this space for readme-driven-development</p>
-<sup><a href="https://tom.preston-werner.com/2010/08/23/readme-driven-development.html" target="_blank">Tom Preston-Werner on readme driven development</a></sup>
+<p>I am using this space for readme driven development</p>
+<sup><a href="https://tom.preston-werner.com/2010/08/23/readme-driven-development.html" target="_blank">Tom Preston-Werner - readme driven development</a></sup>
 
 <hr />
 
