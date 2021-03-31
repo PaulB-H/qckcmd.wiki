@@ -7,14 +7,14 @@
 <h1>VS Code</h1>
 
 alt+b
-
+<pre>
 Ctrl+Shift+[    Fold (collapse) region  editor.fold
 Ctrl+Shift+]    Unfold (uncollapse) region  editor.unfold
 Ctrl+K Ctrl+[   Fold (collapse) all subregions  editor.foldRecursively
 Ctrl+K Ctrl+]   Unfold (uncollapse) all subregions  editor.unfoldRecursively
 Ctrl+K Ctrl+0   Fold (collapse) all regions editor.foldAll
 Ctrl+K Ctrl+J   Unfold (uncollapse) all regions
-
+</pre>
 https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all
 https://code.visualstudio.com/docs/getstarted/keybindings
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf <-- Amazing
