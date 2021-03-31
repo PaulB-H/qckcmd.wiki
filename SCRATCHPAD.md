@@ -25,10 +25,18 @@
 </p>
 
 ```diff
-! Note
-For the following commands, keep Ctrl held but press the other keys one after another!
-```
 
+- Red                            
++ Green                          
+! Orange                         
+# Gray                           
+@@         Bold Purple         @@
+
+
+! Note 
+For the following commands, keep Ctrl held but press the other keys one after another!
+
+```
 
 <p>Ctrl+K Ctrl+[
   <BLOCKQUOTE>
