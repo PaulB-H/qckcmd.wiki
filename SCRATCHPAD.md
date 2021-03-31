@@ -6,8 +6,11 @@
 
 <h1>VS Code</h1>
 
-Alt+B
-Opens current file in browser (with open in browser extension)
+<p>Alt+B
+  <BLOCKQUOTE>
+    Opens current file in browser (with open in browser extension)
+  </BLOCKQUOTE>
+</p>
 
 <p>Ctrl+Shift+[
   <BLOCKQUOTE>
@@ -21,12 +24,36 @@ Opens current file in browser (with open in browser extension)
   </BLOCKQUOTE>
 </p>
 
-Note!!
+```diff
+! Note
 For the following commands, keep Ctrl held but press the other keys one after another!
-Ctrl+K Ctrl+[   Fold (collapse) all subregions  editor.foldRecursively
-Ctrl+K Ctrl+]   Unfold (uncollapse) all subregions  editor.unfoldRecursively
-Ctrl+K Ctrl+0   Fold (collapse) all regions editor.foldAll
-Ctrl+K Ctrl+J   Unfold (uncollapse) all regions
+```
+
+
+<p>Ctrl+K Ctrl+[
+  <BLOCKQUOTE>
+    Fold (collapse) all subregions | editor.foldRecursively
+  </BLOCKQUOTE>
+</p>
+   
+<p>Ctrl+K Ctrl+]
+  <BLOCKQUOTE>
+    Unfold (uncollapse) all subregions  | editor.unfoldRecursively
+  </BLOCKQUOTE>
+</p>
+
+<p>Ctrl+K Ctrl+0   
+  <BLOCKQUOTE>
+    Fold (collapse) all regions |  editor.foldAll
+  </BLOCKQUOTE>
+</p>
+
+   
+<p>Ctrl+K Ctrl+J   
+  <BLOCKQUOTE>
+    Unfold (uncollapse) all regions |  editor.unfoldAll
+  </BLOCKQUOTE>
+</p>
 
 https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all
 https://code.visualstudio.com/docs/getstarted/keybindings
