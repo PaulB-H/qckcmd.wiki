@@ -1,7 +1,8 @@
 <p>Welcome to the qckcmd <strike>wiki</strike> scratchpad!</p>
+<p>I am using this space for readme-driven-development</p>
+<a href="https://tom.preston-werner.com/2010/08/23/readme-driven-development.html" target="_blank">Tom Preston-Werner on readme driven development</a>
 
-
-What goes first?
+<hr />
 
 <h1>VS Code</h1>
 
@@ -17,6 +18,8 @@ Ctrl+K Ctrl+J   Unfold (uncollapse) all regions
 https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all
 https://code.visualstudio.com/docs/getstarted/keybindings
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf <-- Amazing
+
+<hr />
 
 <h1>Git</h1>
 
@@ -48,8 +51,15 @@ git commit -m "subject" -m "extended message"
   </BLOCKQUOTE>
 </p>
 
+<hr />
+
 <h1>GitHub CLI</h1>
+gh repo create
+
+
 <h1>Heroku CLI</h1>
+heroku create
+
 <h1>SSH</h1>
 ssh username@ipaddress
 
