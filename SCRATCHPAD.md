@@ -55,9 +55,11 @@ For the following commands, keep Ctrl held but press the other keys one after an
   </BLOCKQUOTE>
 </p>
 
-https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all
-https://code.visualstudio.com/docs/getstarted/keybindings
-https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf <-- Amazing
+<a href="https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all" target="_blank">stackoverflow.com/questions/39718412</a>
+
+<a href="https://code.visualstudio.com/docs/getstarted/keybindings" target="_blank">visualstudio.com/docs/getstarted/keybindings</a>
+
+<a href="https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf" target="_blank">visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf</a>
 
 <hr />
 
